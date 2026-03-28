@@ -41,7 +41,8 @@
 	in {
 		homeConfigurations = {
 			"ash@nixos" = mkHome "nixos";
-# Future: "ash@laptop" = mkHome "laptop";
+			# "ash@laptop" = mkHome "laptop";
+			"ash@server" = mkHome "server";
 		};
 	};
 }
